@@ -1,0 +1,1 @@
+"C:\Users\agent\pytorch-env\Scripts\python.exe" "C:\Users\agent\Documents\scirptes\chess_ai\execute.py"
